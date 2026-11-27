@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>白塔论坛</title>
+<style>
+:root{--ink:#17202b;--muted:#718096;--line:#e7ebef;--blue:#1d9bf0;--soft:#f5f8fa;--screen:#fff}
+*{box-sizing:border-box} html,body{margin:0;min-height:100%;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans SC",sans-serif;color:var(--ink);background:#e9eef3}
+body{display:flex;justify-content:center;align-items:flex-start;padding:22px 12px}
+.phone{width:min(100%,430px);height:min(900px,calc(100dvh - 44px));min-height:560px;background:var(--screen);border:1px solid #dce2e8;border-radius:28px;overflow:hidden;box-shadow:0 18px 60px #1c31451c;display:flex;flex-direction:column;position:relative}
+.status{height:32px;flex:none;padding:7px 22px 0;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;background:#fff}
+.status-right{letter-spacing:2px;font-size:11px}
+.topbar{height:58px;flex:none;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 17px;gap:13px;background:#ffffffed;z-index:2}
+.brandmark{width:35px;height:35px;border-radius:50%;background:#e8f5fd;color:#1688ce;display:grid;place-items:center;font-size:17px;font-weight:800}
+.heading{min-width:0;flex:1}.heading strong{display:block;font-size:16px;line-height:1.25}.heading small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.top-action{border:0;background:none;color:#536273;font-size:19px;padding:7px;cursor:pointer}
+.feed{overflow-y:auto;overscroll-behavior:contain;flex:1;scrollbar-width:thin;scrollbar-color:#d5dce3 transparent}
+.feed::-webkit-scrollbar,.detail-scroll::-webkit-scrollbar{width:4px}.feed::-webkit-scrollbar-thumb,.detail-scroll::-webkit-scrollbar-thumb{background:#d5dce3;border-radius:8px}
+.post{padding:16px 16px 12px;border-bottom:1px solid var(--line);animation:pop .48s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--delay,0ms);transform-origin:50% 0}
+@keyframes pop{0%{opacity:0;transform:translateY(18px) scale(.985)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.post-head{display:flex;align-items:center;gap:10px}.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#d9edf8,#a9cfe3);color:#35647d;font-size:15px;font-weight:800;flex:none}.avatar.alt{background:linear-gradient(145deg,#f4e8df,#d8c2b1);color:#795d4d}.avatar.third{background:linear-gradient(145deg,#e6e6f8,#c8c8e7);color:#5b5b86}
+.author-block{min-width:0;flex:1}.author{font-size:14px;font-weight:750}.handle{font-size:12px;color:var(--muted);margin-top:2px}.more{color:#8793a0;font-size:19px;letter-spacing:2px;align-self:flex-start}
+.post-body{font-size:15px;line-height:1.72;white-space:pre-wrap;overflow-wrap:anywhere;margin:11px 0 10px}.post-image{width:100%;max-height:300px;object-fit:cover;border-radius:13px;border:1px solid var(--line);display:block;margin:10px 0 12px}
+.post-actions{display:flex;align-items:center;justify-content:space-between;margin-top:11px;color:#657586;font-size:12px}.action{border:0;background:none;padding:7px 3px;color:inherit;display:flex;align-items:center;gap:7px;font-size:12px;cursor:pointer}.action .ico{font-size:17px}.action:active{color:var(--blue)}.action:disabled{cursor:default;opacity:.65}
+.deleted-label{font-size:14px;color:#8793a0;font-weight:600;padding:4px 0 8px}.post.is-deleted{background:#fcfcfd}.post.is-deleted .post-actions{opacity:.5}
+.bottomnav{height:55px;flex:none;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;background:#fff;padding-bottom:env(safe-area-inset-bottom)}.navitem{border:0;background:none;color:#82909e;font-size:19px;display:grid;place-items:center;gap:2px;min-width:52px}.navitem span{font-size:9px}.navitem.active{color:var(--blue)}
+.detail{position:absolute;inset:90px 0 55px;background:#fff;z-index:5;display:flex;flex-direction:column;transform:translateX(102%);transition:transform .28s cubic-bezier(.2,.8,.2,1)}.detail.open{transform:translateX(0)}.detail-head{height:52px;flex:none;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 14px;gap:12px}.back{border:0;background:none;font-size:22px;color:var(--ink);padding:5px 9px 5px 0;cursor:pointer}.detail-head strong{font-size:16px}.detail-scroll{overflow-y:auto;flex:1;padding:17px}.detail-post{padding-bottom:17px;border-bottom:1px solid var(--line)}.detail-post .post-body{font-size:16px;margin-top:15px}.deleted-in-detail{background:#f5f7f9;color:#7b8793;border-radius:10px;padding:17px 14px;font-size:14px;font-weight:600;margin:14px 0 4px}.reply-title{font-size:13px;font-weight:750;margin:18px 0 5px}.reply{display:block;padding:13px 0;border-bottom:1px solid #f0f2f4}.reply-author{font-size:13px;font-weight:750;color:#263442;margin-bottom:5px}.reply-text{font-size:13px;line-height:1.65;color:#344252}.detail-foot{padding:10px 16px;border-top:1px solid var(--line);font-size:11px;color:#9aa4ae;text-align:center}
+.toast{position:absolute;left:50%;bottom:70px;transform:translate(-50%,12px);background:#263442;color:white;padding:9px 14px;border-radius:20px;font-size:12px;opacity:0;pointer-events:none;transition:.2s;z-index:8;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:480px){body{padding:0;background:#fff}.phone{width:100%;height:100dvh;min-height:0;border:0;border-radius:0;box-shadow:none}.detail{inset:90px 0 55px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="phone" role="application" aria-label="白塔论坛">
+  <div class="status"><span>9:41</span><span class="status-right">● ᴡɪғɪ ▰</span></div>
+  <header class="topbar">
+    <div class="brandmark">白</div>
+    <div class="heading"><strong id="forumTitle">白塔论坛</strong><small id="forumSubtitle">校园 · 实时动态</small></div>
+    <button class="top-action" aria-label="搜索" title="搜索">⌕</button>
+    <button class="top-action" aria-label="更多" title="更多">•••</button>
+  </header>
+  <main class="feed" id="feed" aria-label="帖子列表"></main>
+  <nav class="bottomnav" aria-label="底部导航">
+    <button class="navitem active"><b>⌂</b><span>首页</span></button>
+    <button class="navitem"><b>⌕</b><span>发现</span></button>
+    <button class="navitem"><b>♡</b><span>通知</span></button>
+    <button class="navitem"><b>◯</b><span>我的</span></button>
+  </nav>
+  <section class="detail" id="detail" aria-hidden="true">
+    <header class="detail-head"><button class="back" id="backButton" aria-label="返回">‹</button><strong>帖子</strong></header>
+    <div class="detail-scroll" id="detailContent"></div>
+    <div class="detail-foot">白塔论坛 · 评论区</div>
+  </section>
+  <div class="toast" id="toast" role="status"></div>
+</div>
+<script src="content/forum.js"></script>
+<script>
+(() => {
+  const data = window.FORUM_DATA;
+  const feed = document.getElementById('feed');
+  const detail = document.getElementById('detail');
+  const detailContent = document.getElementById('detailContent');
+  const toast = document.getElementById('toast');
+  let activePostId = null;
+  let toastTimer;
+  document.getElementById('forumTitle').textContent = data.title || '论坛';
+  document.getElementById('forumSubtitle').textContent = data.subtitle || '';
+
+  const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const avatarClass = index => index % 3 === 1 ? 'alt' : index % 3 === 2 ? 'third' : '';
+  const avatarText = name => escapeHTML((name || '?').trim().slice(0,1).toUpperCase());
+
+  function renderFeed(){
+    feed.innerHTML = data.posts.map((post,index) => {
+      const deleted = !!post.deletedAfterOpen;
+      const canOpen = !deleted;
+      return `<article class="post ${deleted?'is-deleted':''}" style="--delay:${index*180}ms" data-post-id="${post.id}">
+        <div class="post-head"><div class="avatar ${avatarClass(index)}">${avatarText(post.author)}</div><div class="author-block"><div class="author">${escapeHTML(post.author)}</div><div class="handle">${escapeHTML(post.handle || '@'+post.author)} · ${escapeHTML(post.time || '')}</div></div><div class="more">···</div></div>
+        ${deleted ? `<div class="deleted-label">该帖文已删除</div>` : `<div class="post-body">${escapeHTML(post.body)}</div>${post.image?`<img class="post-image" src="${escapeHTML(post.image)}" alt="帖子配图">`:''}`}
+        <div class="post-actions"><button class="action" disabled><span class="ico">♡</span><span>${Number(post.likes)||0} 赞</span></button><button class="action comment-trigger" data-open="${post.id}" ${canOpen?'':'disabled'}><span class="ico">▢</span><span>评论 ${post.comments.length}</span></button><button class="action" disabled><span class="ico">↗</span><span>分享</span></button></div>
+      </article>`;
+    }).join('');
+    feed.querySelectorAll('[data-open]').forEach(button => button.addEventListener('click', () => openPost(Number(button.dataset.open))));
+  }
+
+  function openPost(id){
+    const post = data.posts.find(item => item.id === id);
+    if(!post || post.deletedAfterOpen) return;
+    activePostId = id;
+    // 特殊剧情：帖子2第一次被点开评论区时，正文立即变成指定删除提示。
+    if(post.deleteOnOpen && !post.deletedAfterOpen){
+      post.deletedAfterOpen = true;
+      renderFeed();
+    }
+    const isDeletedDetail = !!post.deleteOnOpen;
+    detailContent.innerHTML = `<div class="detail-post">
+      <div class="post-head"><div class="avatar">${avatarText(post.author)}</div><div class="author-block"><div class="author">${escapeHTML(post.author)}</div><div class="handle">${escapeHTML(post.handle || '@'+post.author)} · ${escapeHTML(post.time || '')}</div></div></div>
+      ${isDeletedDetail ? `<div class="deleted-in-detail">该帖子文删除</div>` : `<div class="post-body">${escapeHTML(post.body)}</div>${post.image?`<img class="post-image" src="${escapeHTML(post.image)}" alt="帖子配图">`:''}`}
+      <div class="post-actions"><span>♡ ${Number(post.likes)||0} 赞</span><span>评论 ${post.comments.length}</span></div>
+    </div><div class="reply-title">评论</div>${post.comments.map((comment,index)=>{const item=typeof comment==='string'?{author:`用户 ${index+1}`,text:comment}:comment;return `<div class="reply"><div class="reply-author">${escapeHTML(item.author || `用户 ${index+1}`)}</div><div class="reply-text">${escapeHTML(item.text ?? item.body ?? '')}</div></div>`;}).join('')}`;
+    detail.classList.add('open');
+    detail.setAttribute('aria-hidden','false');
+  }
+
+  function closePost(){
+    detail.classList.remove('open');
+    detail.setAttribute('aria-hidden','true');
+    activePostId = null;
+    // 删除状态保存在帖子数据中；退出后重新渲染，且该帖评论入口保持禁用。
+    renderFeed();
+  }
+  document.getElementById('backButton').addEventListener('click', closePost);
+  document.addEventListener('keydown', event => { if(event.key === 'Escape' && detail.classList.contains('open')) closePost(); });
+  renderFeed();
+})();
+</script>
+</body>
+</html>
