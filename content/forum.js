@@ -90,7 +90,7 @@ window.FORUM_DATA = {
       author: "kks",
       handle: "@kks",
       time: "刚刚",
-      body: "今天的论坛我怎么看不懂了？\n白小纯是谁？跟3C素啥关系啊？",
+      body: "今天的论坛我怎么看不懂了？\n白小纯是谁？跟3    C素啥关系啊？",
       image: null,
       likes: 59,
       comments: [
@@ -126,7 +126,7 @@ window.FORUM_DATA = {
       handle: "@blurry",
       time: "刚刚",
       body: "刷到一张纯妹的偷拍视角，好伤心，我妹妹猪怎么变成男的了😭",
-      image: "images/post10.jpeg",
+      image: "images/早期影像1.jpeg",
       likes: 19,
       comments: []
     },
@@ -136,7 +136,7 @@ window.FORUM_DATA = {
       handle: "@bcbc",
       time: "刚刚",
       body: "放生一张纯妹在隔壁授勋的直拍",
-      image: "images/post11.jpeg",
+      image: "images/web队服.jpeg",
       likes: 22,
       comments: []
     },
@@ -234,7 +234,7 @@ window.FORUM_DATA = {
       handle: "@musicode",
       time: "刚刚",
       body: "白塔还能跳级啊？刚去管理部那边交付，旁边有个没见过的人和管理员聊，听见他说“我还得从C级开始吗？”管理员说“等审批下来才能给你S级权限，这两天你先刷suk的权限卡”",
-      image: "images/post19.jpeg",
+      image: "images/偷拍.jpeg",
       likes: 16,
       comments: [
         { author: "egg", text: "蹲" },
