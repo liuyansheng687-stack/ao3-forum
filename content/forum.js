@@ -91,7 +91,7 @@ window.FORUM_DATA = {
       handle: "@juicy",
       time: "刚刚",
       body: "想看bxc网黄视频dm我呀，我家赛级小公狗嘿嘿",
-      image: "images/1(5).jpeg",
+      image: "images/1(5).jpg",
       likes: 0,
       comments: [],
       deleteOnOpen: true
@@ -148,7 +148,7 @@ window.FORUM_DATA = {
       handle: "@blurry",
       time: "刚刚",
       body: "刷到一张纯妹的偷拍视角，好伤心，我妹妹猪怎么变成男的了😭，看我早期小猪妹洗洗眼睛",
-      image: "images/1(8).jpeg",
+      image: "images/1(8).jpg",
       likes: 19,
       comments: []
     },
@@ -158,7 +158,7 @@ window.FORUM_DATA = {
       handle: "@bcbc",
       time: "刚刚",
       body: "放生一张纯妹在隔壁授勋的直拍",
-      image: "images/1(1).jpeg",
+      image: "images/1(1).jpg",
       likes: 22,
       comments: []
     },
@@ -256,7 +256,7 @@ window.FORUM_DATA = {
       handle: "@musicode",
       time: "刚刚",
       body: "白塔还能跳级啊？刚去管理部那边交付，旁边有个没见过的人和管理员聊，听见他说“我还得从C级开始吗？”管理员说“等审批下来才能给你S级权限，这两天你先刷suk的权限卡”",
-      image: "images/偷拍.jpeg",
+      image: "images/偷拍.jpg",
       likes: 16,
       comments: [
         { author: "egg", text: "蹲" },
