@@ -4,7 +4,7 @@
  */
 window.FORUM_DATA = {
   title: "白塔论坛",
-  subtitle: "校园 · 实时动态",
+  subtitle: "内部 · 实时动态",
   posts: [
     {
       id: 1,
