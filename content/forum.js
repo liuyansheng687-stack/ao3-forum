@@ -85,6 +85,28 @@ window.FORUM_DATA = {
       likes: 0,
       comments: []
     },
+     {
+      id: 24,
+      author: "juicy",
+      handle: "@juicy",
+      time: "刚刚",
+      body: "想看bxc网黄视频dm我呀，我家赛级小公狗嘿嘿",
+      image: "images/1(5).jpeg",
+      likes: 0,
+      comments: [],
+      deleteOnOpen: true
+    },
+     {
+      id: 25,
+      author: "nobodyknowsme",
+      handle: "@nobodyknowsme",
+      time: "刚刚",
+      body: "求白小纯网黄视频",
+      image: null,
+      likes: 1,
+      comments: [{ author: "luvletters", text: "nb，suk有" },],
+      deleteOnOpen: true
+    },
     {
       id: 8,
       author: "kks",
@@ -98,7 +120,7 @@ window.FORUM_DATA = {
         { author: "molly", text: "谁还记得当年bxc刚来那会被叫3C之子、3su之子" },
         { author: "catcard", text: "老父变前夫" },
         { author: "molly", text: "未必是前夫" },
-        { author: "dududu", text: "白小纯是21级进塔的，第一次评级A级向导，后来测试作战考核评价是作战能力堪比A级哨兵，总评级是A+，所以从一年级就开始接高等级任务，最后一次任务过程中受伤被曝出病例写的是流产，同时被曝出来的还有他进塔前的网黄账号。当时他和塔里几个哨兵的关系很微妙，所以当时都在涛孩子是谁的" },
+        { author: "dududu", text: "白小纯是21级进塔的，第一次评级A级向导，后来测试作战考核评价是作战能力堪比A级哨兵，总评级是A+，一开始就接外务，最后一次任务过程中受伤被曝出病例写的是流产，同时被曝出来的还有他进塔前的网黄账号。当时他和塔里几个哨兵的关系很微妙，所以当时都在涛孩子是谁的" },
         { author: "speed", text: "我知道他和zhs、suk走得很近，还有谁吗？" },
         { author: "nanami", text: "最重要的bxc当时17岁怎么没人说" },
         { author: "milkywayz", text: "卧槽未成年吗？" },
@@ -125,8 +147,8 @@ window.FORUM_DATA = {
       author: "blurry",
       handle: "@blurry",
       time: "刚刚",
-      body: "刷到一张纯妹的偷拍视角，好伤心，我妹妹猪怎么变成男的了😭",
-      image: "images/早期影像1.jpeg",
+      body: "刷到一张纯妹的偷拍视角，好伤心，我妹妹猪怎么变成男的了😭，看我早期小猪妹洗洗眼睛",
+      image: "images/1(8).jpeg",
       likes: 19,
       comments: []
     },
@@ -136,7 +158,7 @@ window.FORUM_DATA = {
       handle: "@bcbc",
       time: "刚刚",
       body: "放生一张纯妹在隔壁授勋的直拍",
-      image: "images/web队服.jpeg",
+      image: "images/1(1).jpeg",
       likes: 22,
       comments: []
     },
