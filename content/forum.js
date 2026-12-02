@@ -47,6 +47,18 @@ window.FORUM_DATA = {
         { author: "用户 1", text: "白塔比较少见的男向导，前两年因为一些事休学了" },
         { author: "用户 2", text: "纯皇" }
       ]
+    },
+        {
+      id: 4,
+      author: "zxc",
+      handle: "@zxc",
+      time: "刚刚",
+      body: "论什么背景能在白塔跳级？",
+      image: null,
+      likes: 8,
+      comments: [
+        { author: "zxc", text: "不可能吧" }
+      ]
     }
   ]
 };
