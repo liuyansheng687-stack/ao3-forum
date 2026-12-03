@@ -108,7 +108,7 @@ window.FORUM_DATA = {
       likes: 2,
       comments: [],
       deleteOnOpen: true
-    }
+    },
     {
       id: 8,
       author: "kks",
