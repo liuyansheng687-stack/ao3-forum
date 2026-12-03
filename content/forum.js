@@ -52,7 +52,8 @@ window.FORUM_DATA = {
       body: "商店的巧克力棒一直是那三种口味，人外面都出800种限定了",
       image: null,
       likes: 0,
-      comments: []
+      comments: [],
+      deleteOnOpen: true
     },
     {
       id: 5,
@@ -106,7 +107,8 @@ window.FORUM_DATA = {
         { author: "luvletters", text: "所以这是未解之谜" },
         { author: "kks", text: "不是，等下，他出任务流产的时候还是未成年，进塔之前是网黄？？？" },
         { author: "weekend", text: "en……其实巧克力棒这人挺可怜的，被福利院收容，没想到福利院是个魔窟……，要不是suk出任务发现他已经觉醒了给他带回来，还不知道会怎么样……" }
-      ]
+      ],
+      deleteOnOpen: true
     },
     {
       id: 9,
@@ -150,7 +152,8 @@ window.FORUM_DATA = {
         { author: "exsize", text: "换了个名字去别的塔了" },
         { author: "dududu", text: "去做老本行了" },
         { author: "asas", text: "出外务。他这两年真接了挺多任务的，现在任务积分榜第六皮下就是他" }
-      ]
+      ],
+      deleteOnOpen: true
     },
     {
       id: 13,
