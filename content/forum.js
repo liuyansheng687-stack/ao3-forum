@@ -52,8 +52,7 @@ window.FORUM_DATA = {
       body: "商店的巧克力棒一直是那三种口味，人外面都出800种限定了",
       image: null,
       likes: 0,
-      comments: [],
-      deleteOnOpen: true
+      comments: []
     },
     {
       id: 5,
@@ -85,34 +84,12 @@ window.FORUM_DATA = {
       likes: 0,
       comments: []
     },
-     {
-      id: 24,
-      author: "juicy",
-      handle: "@juicy",
-      time: "刚刚",
-      body: "想看bxc网黄视频dm我呀，我家赛级小公狗嘿嘿",
-      image: "images/1(5).jpg",
-      likes: 0,
-      comments: [],
-      deleteOnOpen: true
-    },
-     {
-      id: 25,
-      author: "nobodyknowsme",
-      handle: "@nobodyknowsme",
-      time: "刚刚",
-      body: "求白小纯网黄视频",
-      image: null,
-      likes: 1,
-      comments: [{ author: "luvletters", text: "nb，suk有" },],
-      deleteOnOpen: true
-    },
     {
       id: 8,
       author: "kks",
       handle: "@kks",
       time: "刚刚",
-      body: "今天的论坛我怎么看不懂了？\n白小纯是谁？跟3    C素啥关系啊？",
+      body: "今天的论坛我怎么看不懂了？\n白小纯是谁？跟3C素啥关系啊？",
       image: null,
       likes: 59,
       comments: [
@@ -120,7 +97,7 @@ window.FORUM_DATA = {
         { author: "molly", text: "谁还记得当年bxc刚来那会被叫3C之子、3su之子" },
         { author: "catcard", text: "老父变前夫" },
         { author: "molly", text: "未必是前夫" },
-        { author: "dududu", text: "白小纯是21级进塔的，第一次评级A级向导，后来测试作战考核评价是作战能力堪比A级哨兵，总评级是A+，一开始就接外务，最后一次任务过程中受伤被曝出病例写的是流产，同时被曝出来的还有他进塔前的网黄账号。当时他和塔里几个哨兵的关系很微妙，所以当时都在涛孩子是谁的" },
+        { author: "dududu", text: "白小纯是21级进塔的，第一次评级A级向导，后来测试作战考核评价是作战能力堪比A级哨兵，总评级是A+，所以从一年级就开始接高等级任务，最后一次任务过程中受伤被曝出病例写的是流产，同时被曝出来的还有他进塔前的网黄账号。当时他和塔里几个哨兵的关系很微妙，所以当时都在涛孩子是谁的" },
         { author: "speed", text: "我知道他和zhs、suk走得很近，还有谁吗？" },
         { author: "nanami", text: "最重要的bxc当时17岁怎么没人说" },
         { author: "milkywayz", text: "卧槽未成年吗？" },
@@ -129,8 +106,7 @@ window.FORUM_DATA = {
         { author: "luvletters", text: "所以这是未解之谜" },
         { author: "kks", text: "不是，等下，他出任务流产的时候还是未成年，进塔之前是网黄？？？" },
         { author: "weekend", text: "en……其实巧克力棒这人挺可怜的，被福利院收容，没想到福利院是个魔窟……，要不是suk出任务发现他已经觉醒了给他带回来，还不知道会怎么样……" }
-      ],
-      deleteOnOpen: true
+      ]
     },
     {
       id: 9,
@@ -147,8 +123,8 @@ window.FORUM_DATA = {
       author: "blurry",
       handle: "@blurry",
       time: "刚刚",
-      body: "刷到一张纯妹的偷拍视角，好伤心，我妹妹猪怎么变成男的了😭，看我早期小猪妹洗洗眼睛",
-      image: "images/1(8).jpg",
+      body: "刷到一张纯妹的偷拍视角，好伤心，我妹妹猪怎么变成男的了😭",
+      image: "images/post10.jpeg",
       likes: 19,
       comments: []
     },
@@ -158,7 +134,7 @@ window.FORUM_DATA = {
       handle: "@bcbc",
       time: "刚刚",
       body: "放生一张纯妹在隔壁授勋的直拍",
-      image: "images/1(1).jpg",
+      image: "images/post11.jpeg",
       likes: 22,
       comments: []
     },
@@ -174,8 +150,7 @@ window.FORUM_DATA = {
         { author: "exsize", text: "换了个名字去别的塔了" },
         { author: "dududu", text: "去做老本行了" },
         { author: "asas", text: "出外务。他这两年真接了挺多任务的，现在任务积分榜第六皮下就是他" }
-      ],
-      deleteOnOpen: true
+      ]
     },
     {
       id: 13,
@@ -256,7 +231,7 @@ window.FORUM_DATA = {
       handle: "@musicode",
       time: "刚刚",
       body: "白塔还能跳级啊？刚去管理部那边交付，旁边有个没见过的人和管理员聊，听见他说“我还得从C级开始吗？”管理员说“等审批下来才能给你S级权限，这两天你先刷suk的权限卡”",
-      image: "images/偷拍.jpg",
+      image: "images/post19.jpeg",
       likes: 16,
       comments: [
         { author: "egg", text: "蹲" },
