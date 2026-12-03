@@ -299,5 +299,5 @@ window.FORUM_DATA = {
         { author: "sugarplum", text: "T T…我知道的" }
       ]
     }
-  ]
+   ].reverse()
 };
