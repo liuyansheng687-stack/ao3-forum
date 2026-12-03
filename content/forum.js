@@ -85,6 +85,30 @@ window.FORUM_DATA = {
       likes: 0,
       comments: []
     },
+        {
+      id: 24,
+      author: "nobodyknowsme",
+      handle: "@nobodyknowsme",
+      time: "刚刚",
+      body: "求白小纯网黄视频",
+      image: null,
+      likes: 1,
+      comments: [
+        { author: "luvletters", text: "nb，suk有" }
+      ],
+           deleteOnOpen: true
+    },
+    {
+      id: 25,
+      author: "juicy",
+      handle: "@juicy",
+      time: "刚刚",
+      body: "想看bxc网黄视频dm我呀，我家赛级小公狗嘿嘿",
+      image: null,
+      likes: 2,
+      comments: [],
+      deleteOnOpen: true
+    }
     {
       id: 8,
       author: "kks",
